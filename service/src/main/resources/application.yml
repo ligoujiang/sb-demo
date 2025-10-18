@@ -1,0 +1,23 @@
+spring:
+  profiles:
+    active: dev
+  datasource:
+    driver-class-name: ${sb-demo.datasource.driver-class-name}
+    url: ${sb-demo.datasource.url}
+    username: ${sb-demo.datasource.username}
+    password: ${sb-demo.datasource.password}
+
+#禁用security
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.security.servlet.SecurityAutoConfiguration
+logging:
+  level:
+    com:
+      pxy:
+        mapper: debug
+        service: info
+        controller: info
+
+
+
+
